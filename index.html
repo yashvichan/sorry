@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>For Yug ❤️</title>
+
+<style>
+
+body{
+background: #ffe6f0;
+font-family: Arial;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.box{
+background:white;
+padding:40px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+input{
+padding:10px;
+font-size:16px;
+margin-top:10px;
+}
+
+button{
+padding:10px 20px;
+margin-top:15px;
+background:#ff4d88;
+border:none;
+color:white;
+font-size:16px;
+border-radius:8px;
+cursor:pointer;
+}
+
+button:hover{
+background:#ff1a66;
+}
+
+#msg{
+margin-top:15px;
+color:red;
+}
+
+</style>
+</head>
+
+
+<body>
+
+<div class="box">
+
+<h2>Before entering ❤️</h2>
+
+<p>Answer this question to confirm it's you</p>
+
+<h3>29 + 4 = ?</h3>
+
+<input type="text" id="answer" placeholder="Your answer">
+
+<br>
+
+<button onclick="checkAnswer()">Enter</button>
+
+<p id="msg"></p>
+
+</div>
+
+
+<script>
+
+function checkAnswer(){
+
+let ans = document.getElementById("answer").value;
+
+if(ans == "31"){
+window.location.href="choice.html";
+}
+else if(ans == "33"){
+document.getElementById("msg").innerHTML =
+"Mathematically correct… but emotionally wrong 😌";
+}
+else{
+document.getElementById("msg").innerHTML =
+"Nice try, but you're not him 😏";
+}
+
+}
+
+
+</script>
+
+</body>
+</html>
